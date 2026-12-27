@@ -1,11 +1,8 @@
-import 'react'
+import { auth } from "@clerk/nextjs/server";
+import { redirect } from "next/navigation";
 
-const page = () => {
-  return (
-    <div className='min-h-screen bg-background text-foreground'>
-      home page
-    </div>
-  )
+export default async function HomePage() {
+  const { userId } = await auth();
+
+  redirect(userId ? "/dashboard" : "/login");
 }
-
-export default page
