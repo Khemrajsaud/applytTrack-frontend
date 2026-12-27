@@ -1,4 +1,4 @@
-import {
+﻿import {
   BriefcaseBusiness,
   CalendarCheck,
   TrendingUp,
@@ -43,7 +43,7 @@ export default function DashboardPage() {
           </h1>
 
           <p className="mt-1 text-sm text-muted-foreground">
-            Welcome back! Here's an overview of your job search.
+            Welcome back! Here&apos;s an overview of your job search.
           </p>
         </div>
 
